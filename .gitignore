@@ -1,0 +1,6 @@
+# Ignore MongoDB data directory
+backend/mongo-data/
+# Ignore .env file
+.env
+.DS_Store
+.vscode/

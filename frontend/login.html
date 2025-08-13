@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <h1>Login to Your Account</h1>
+        <button id="google-signup" class="btn google-btn">Continue with Google</button>
+        <p>OR</p>
+        <form id="loginForm" novalidate>
+            <div>
+                <label for="email" >Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div>
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create a password" required>
+            </div>
+            <div>
+                <a href="forgot-password.html">Forgot your password?</a>
+            </div>
+
+            <button type="submit" class="btn">Login</button>
+        </form>
+        <p>Don't have an account? <a href="signUp.html">Sign up</a></p>
+        <div id="error"></div>
+        <p id="responseMessage"></p>
+        <div id="resend-container" style="display: none; margin-top: 1em;">
+            <!-- <p style="color: red;">Your email is not verified.</p> -->
+            <button id="resend-btn" class="btn">Resend Verification Email</button>
+        <p id="resend-message" style="margin-top: 0.5em;"></p>
+        </div>
+    </main>
+    <script src="login.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+Update forgot-password flow for users with Google auth
+
+
+5. add additional user data fields
+9. Environment Aware logging
+10. Error handling middleware in Production
+11. unit tests
+12. soft deletes and audit logs (mark users as false as opposed to deleting)
+13.track login history in Production
+account lockout after too many failed login attempts, cant use same password as last time in Production
+Express Validator in Production
